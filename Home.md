@@ -2,5 +2,5 @@ Welcome to the BeagleBone wiki!
 # Overview
 TBD
 # Table of content
-* Bootloader
+* [Bootloader](https://github.com/NhiVPham/BeagleBone/wiki/Bootloader)
 # Reference
