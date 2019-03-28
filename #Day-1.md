@@ -14,5 +14,6 @@ The Beaglebone Green Wireless has a lot of preinstalled software:
 
 ## Links
 
+* http://wiki.seeedstudio.com/BeagleBone_Green_Wireless/
 * https://elinux.org/Beagleboard:BeagleBoneBlack_Debian
 * http://kingofprotons.blogspot.com/p/connecting-with-beaglebone.html
