@@ -6,6 +6,12 @@
 ssh root@192.168.7.2
 ```
 
+## Software Specs
+
+The Beaglebone Green Wireless has a lot of preinstalled software:
+* Window Manager: LXDE
+* Development IDE: Cloud9
+
 ## Links
 
 * https://elinux.org/Beagleboard:BeagleBoneBlack_Debian
