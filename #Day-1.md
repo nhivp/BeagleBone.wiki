@@ -49,7 +49,14 @@ mmcblk0boot0 179:8    0    2M  1 disk
 mmcblk0boot1 179:16   0    2M  1 disk 
 mmcblk0      179:0    0  3.7G  0 disk 
 `-mmcblk0p1  179:1    0  3.7G  0 part /
+root@beaglebone:~# cat /proc/partitions 
+major minor  #blocks  name
 
+ 179        0    3817472 mmcblk0
+ 179        1    3816448 mmcblk0p1
+ 179       16       2048 mmcblk0boot1
+ 179        8       2048 mmcblk0boot0
+root@beaglebone:~# 
 ```
 
 ## Links
