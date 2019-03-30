@@ -43,13 +43,6 @@ tmpfs            99M  8.3M   91M   9% /run
 tmpfs           247M     0  247M   0% /dev/shm
 tmpfs           5.0M  4.0K  5.0M   1% /run/lock
 tmpfs           247M     0  247M   0% /sys/fs/cgroup
-root@beaglebone:~# lsblk
-NAME         MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
-mmcblk0boot0 179:8    0    2M  1 disk 
-mmcblk0boot1 179:16   0    2M  1 disk 
-mmcblk0      179:0    0  3.7G  0 disk 
-`-mmcblk0p1  179:1    0  3.7G  0 part /
-
 root@beaglebone:~# cat /proc/partitions 
 major minor  #blocks  name
 
@@ -57,7 +50,14 @@ major minor  #blocks  name
  179        1    3816448 mmcblk0p1
  179       16       2048 mmcblk0boot1
  179        8       2048 mmcblk0boot0
-root@beaglebone:~# 
+root@beaglebone:~#
+root@beaglebone:~# lsblk
+NAME         MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+mmcblk0boot0 179:8    0    2M  1 disk 
+mmcblk0boot1 179:16   0    2M  1 disk 
+mmcblk0      179:0    0  3.7G  0 disk 
+`-mmcblk0p1  179:1    0  3.7G  0 part /
+ 
 ```
 
 ## Links
