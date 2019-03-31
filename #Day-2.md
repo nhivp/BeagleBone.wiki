@@ -8,3 +8,4 @@
 ## Aboriginal Linux 
 
 * http://landley.net/aboriginal/about.html
+* https://www.youtube.com/watch?v=Sk9TatW9ino
